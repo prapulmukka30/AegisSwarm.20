@@ -1,5 +1,6 @@
 .env
 .vercel
+.vscode/
 __pycache__/
 *.pyc
 chroma_db/
